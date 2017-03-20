@@ -5,7 +5,7 @@
 |Number of executable lines          |54||
 |Number of executed lines            |47|87%|
 |Number of unexecuted lines          |7|13%|
-|Average hits per executed line      |2323||
+|Average hits per executed line      |2324||
 |Number of procedures                |3||
 |Number of executed procedures       |3|100%|
 |Number of unexecuted procedures     |0|0%|
@@ -21,7 +21,7 @@
 
 #### Executed procedures
 
- + *subroutine* **set_states14**: tested **6064** times
+ + *subroutine* **set_states14**: tested **6065** times
  + *function* **description**: tested **4** times
  + *subroutine* **compute_fluxes**: tested **2** times
 

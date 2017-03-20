@@ -2,28 +2,28 @@
 
 |Metrics|||
 | --- | --- | --- |
-|Number of executable lines          |69||
-|Number of executed lines            |61|88%|
-|Number of unexecuted lines          |8|12%|
+|Number of executable lines          |66||
+|Number of executed lines            |61|92%|
+|Number of unexecuted lines          |5|8%|
 |Average hits per executed line      |2088||
-|Number of procedures                |10||
-|Number of executed procedures       |9|90%|
-|Number of unexecuted procedures     |1|10%|
+|Number of procedures                |9||
+|Number of executed procedures       |9|100%|
+|Number of unexecuted procedures     |0|0%|
 |Average hits per executed procedure |2022||
 
  --- 
-[![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:2H&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=88%25%7c12%25)]()
-[![procedures](http://www.google.com/chart?cht=p&chs=300x150&chd=s:3G&chtt=Coverage%20of%20procedures&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=90%25%7c10%25)]()
+[![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:4F&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=92%25%7c8%25)]()
+[![procedures](http://www.google.com/chart?cht=p&chs=300x150&chd=s:9A&chtt=Coverage%20of%20procedures&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=100%25%7c0%25)]()
 
 #### Unexecuted procedures
 
- + *subroutine* **compute_p23**, line 121
+ + *none*
 
 #### Executed procedures
 
- + *subroutine* **compute_waves**: tested **6062** times
- + *subroutine* **compute_up23**: tested **6062** times
- + *subroutine* **compute_waves_up23**: tested **6062** times
+ + *subroutine* **compute_waves**: tested **6063** times
+ + *subroutine* **compute_up23**: tested **6063** times
+ + *subroutine* **compute_waves_up23**: tested **6063** times
  + *subroutine* **initialize**: tested **4** times
  + *subroutine* **solve**: tested **2** times
  + *subroutine* **compute_u23**: tested **2** times

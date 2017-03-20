@@ -22,8 +22,8 @@
 #### Executed procedures
 
  + *subroutine* **cons_assign_cons**: tested **108735** times
- + *function* **velocity**: tested **60511** times
- + *function* **pressure**: tested **30255** times
+ + *function* **velocity**: tested **60515** times
+ + *function* **pressure**: tested **30257** times
  + *subroutine* **compute_fluxes**: tested **24250** times
  + *function* **real_multiply_cons**: tested **18125** times
  + *function* **sub**: tested **18125** times
