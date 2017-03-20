@@ -9,7 +9,7 @@
 |Number of procedures                |19||
 |Number of executed procedures       |19|100%|
 |Number of unexecuted procedures     |0|0%|
-|Average hits per executed procedure |12||
+|Average hits per executed procedure |13||
 
  --- 
 [![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:7C&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=97%25%7c3%25)]()
@@ -21,10 +21,10 @@
 
 #### Executed procedures
 
- + *function* **momentum**: tested **102** times
- + *function* **energy**: tested **101** times
- + *subroutine* **prim_assign_prim**: tested **18** times
- + *function* **primitive_compressible_instance**: tested **4** times
+ + *function* **momentum**: tested **103** times
+ + *function* **energy**: tested **102** times
+ + *subroutine* **prim_assign_prim**: tested **20** times
+ + *function* **primitive_compressible_instance**: tested **5** times
  + *function* **description**: tested **2** times
  + *subroutine* **destroy**: tested **2** times
  + *function* **primitive_compressible_pointer**: tested **1** times

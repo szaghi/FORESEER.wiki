@@ -5,7 +5,7 @@
 |Number of executable lines          |111||
 |Number of executed lines            |108|97%|
 |Number of unexecuted lines          |3|3%|
-|Average hits per executed line      |15557||
+|Average hits per executed line      |15558||
 |Number of procedures                |19||
 |Number of executed procedures       |19|100%|
 |Number of unexecuted procedures     |0|0%|
@@ -21,16 +21,16 @@
 
 #### Executed procedures
 
- + *subroutine* **cons_assign_cons**: tested **108728** times
- + *function* **velocity**: tested **60497** times
- + *function* **pressure**: tested **30248** times
+ + *subroutine* **cons_assign_cons**: tested **108730** times
+ + *function* **velocity**: tested **60499** times
+ + *function* **pressure**: tested **30249** times
  + *subroutine* **compute_fluxes**: tested **24246** times
  + *function* **real_multiply_cons**: tested **18123** times
  + *function* **sub**: tested **18123** times
  + *function* **conservative_compressible_pointer**: tested **12123** times
  + *function* **add**: tested **12062** times
  + *function* **cons_divide_real**: tested **6001** times
- + *function* **conservative_compressible_instance**: tested **9** times
+ + *function* **conservative_compressible_instance**: tested **10** times
  + *function* **description**: tested **8** times
  + *subroutine* **compute_fluxes_from_primitive**: tested **3** times
  + *subroutine* **destroy**: tested **3** times
