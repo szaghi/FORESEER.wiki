@@ -3,25 +3,26 @@
 |Metrics|||
 | --- | --- | --- |
 |Number of executable lines          |54||
-|Number of executed lines            |27|50%|
-|Number of unexecuted lines          |27|50%|
-|Average hits per executed line      |4041||
+|Number of executed lines            |47|87%|
+|Number of unexecuted lines          |7|13%|
+|Average hits per executed line      |2322||
 |Number of procedures                |3||
-|Number of executed procedures       |2|67%|
-|Number of unexecuted procedures     |1|33%|
-|Average hits per executed procedure |3031||
+|Number of executed procedures       |3|100%|
+|Number of unexecuted procedures     |0|0%|
+|Average hits per executed procedure |2022||
 
  --- 
-[![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:ff&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=50%25%7c50%25)]()
-[![procedures](http://www.google.com/chart?cht=p&chs=300x150&chd=s:pU&chtt=Coverage%20of%20procedures&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=67%25%7c33%25)]()
+[![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:1I&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=87%25%7c13%25)]()
+[![procedures](http://www.google.com/chart?cht=p&chs=300x150&chd=s:9A&chtt=Coverage%20of%20procedures&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=100%25%7c0%25)]()
 
 #### Unexecuted procedures
 
- + *function* **description**, line 68
+ + *none*
 
 #### Executed procedures
 
  + *subroutine* **set_states14**: tested **6062** times
+ + *function* **description**: tested **4** times
  + *subroutine* **compute_fluxes**: tested **1** times
 
  --- 
