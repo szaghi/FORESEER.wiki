@@ -21,8 +21,8 @@
 
 #### Executed procedures
 
- + *function* **gam**: tested **60609** times
- + *function* **speed_of_sound**: tested **18124** times
+ + *function* **gam**: tested **60613** times
+ + *function* **speed_of_sound**: tested **18126** times
  + *function* **eos_compressible_instance**: tested **12** times
  + *function* **energy**: tested **9** times
  + *function* **cv**: tested **4** times
