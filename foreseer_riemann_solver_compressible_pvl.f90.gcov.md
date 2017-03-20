@@ -3,32 +3,32 @@
 |Metrics|||
 | --- | --- | --- |
 |Number of executable lines          |69||
-|Number of executed lines            |30|43%|
-|Number of unexecuted lines          |39|57%|
-|Average hits per executed line      |4243||
+|Number of executed lines            |61|88%|
+|Number of unexecuted lines          |8|12%|
+|Average hits per executed line      |2088||
 |Number of procedures                |10||
-|Number of executed procedures       |5|50%|
-|Number of unexecuted procedures     |5|50%|
-|Average hits per executed procedure |3637||
+|Number of executed procedures       |9|90%|
+|Number of unexecuted procedures     |1|10%|
+|Average hits per executed procedure |2022||
 
  --- 
-[![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:aj&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=43%25%7c57%25)]()
-[![procedures](http://www.google.com/chart?cht=p&chs=300x150&chd=s:ff&chtt=Coverage%20of%20procedures&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=50%25%7c50%25)]()
+[![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:2H&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=88%25%7c12%25)]()
+[![procedures](http://www.google.com/chart?cht=p&chs=300x150&chd=s:3G&chtt=Coverage%20of%20procedures&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=90%25%7c10%25)]()
 
 #### Unexecuted procedures
 
  + *subroutine* **compute_p23**, line 121
- + *subroutine* **compute_u23**, line 128
- + *subroutine* **compute_waves_u23**, line 145
- + *subroutine* **initialize**, line 98
- + *subroutine* **solve_u23**, line 220
 
 #### Executed procedures
 
+ + *subroutine* **compute_waves**: tested **6062** times
  + *subroutine* **compute_up23**: tested **6062** times
  + *subroutine* **compute_waves_up23**: tested **6062** times
- + *subroutine* **compute_waves**: tested **6061** times
- + *subroutine* **solve**: tested **1** times
+ + *subroutine* **initialize**: tested **4** times
+ + *subroutine* **solve**: tested **2** times
+ + *subroutine* **compute_u23**: tested **2** times
+ + *subroutine* **compute_waves_u23**: tested **2** times
+ + *subroutine* **solve_u23**: tested **1** times
  + *subroutine* **solve_up23**: tested **1** times
 
  --- 

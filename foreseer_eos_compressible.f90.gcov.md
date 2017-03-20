@@ -5,11 +5,11 @@
 |Number of executable lines          |62||
 |Number of executed lines            |61|98%|
 |Number of unexecuted lines          |1|2%|
-|Average hits per executed line      |3875||
+|Average hits per executed line      |3877||
 |Number of procedures                |10||
 |Number of executed procedures       |10|100%|
 |Number of unexecuted procedures     |0|0%|
-|Average hits per executed procedure |7878||
+|Average hits per executed procedure |7880||
 
  --- 
 [![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:8B&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=98%25%7c2%25)]()
@@ -21,13 +21,13 @@
 
 #### Executed procedures
 
- + *function* **gam**: tested **60615** times
- + *function* **speed_of_sound**: tested **18126** times
+ + *function* **gam**: tested **60633** times
+ + *function* **speed_of_sound**: tested **18130** times
  + *function* **eos_compressible_instance**: tested **13** times
- + *function* **energy**: tested **9** times
+ + *function* **energy**: tested **12** times
  + *function* **cv**: tested **4** times
+ + *function* **density**: tested **4** times
  + *function* **R**: tested **4** times
- + *function* **density**: tested **3** times
  + *function* **cp**: tested **2** times
  + *function* **pressure**: tested **2** times
  + *function* **temperature**: tested **2** times
