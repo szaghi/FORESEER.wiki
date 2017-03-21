@@ -3,16 +3,16 @@
 |Metrics| | |
 | --- | --- | --- |
 |Number of executable lines          |112| |
-|Number of executed lines            |109|97%|
-|Number of unexecuted lines          |3|3%|
-|Average hits per executed line      |8| |
+|Number of executed lines            |110|98%|
+|Number of unexecuted lines          |2|2%|
+|Average hits per executed line      |9| |
 |Number of procedures                |19| |
 |Number of executed procedures       |19|100%|
 |Number of unexecuted procedures     |0|0%|
 |Average hits per executed procedure |13| |
 
  --- 
-[![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:7C&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=97%25%7c3%25)]()
+[![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:8B&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=98%25%7c2%25)]()
 [![procedures](http://www.google.com/chart?cht=p&chs=300x150&chd=s:9A&chtt=Coverage%20of%20procedures&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=100%25%7c0%25)]()
 
 #### Unexecuted procedures
@@ -23,15 +23,15 @@
 
  + *function* **momentum**: tested **103** times
  + *function* **energy**: tested **102** times
- + *subroutine* **prim_assign_prim**: tested **20** times
+ + *subroutine* **prim_assign_prim**: tested **21** times
  + *function* **primitive_compressible_instance**: tested **5** times
  + *function* **description**: tested **2** times
  + *subroutine* **destroy**: tested **2** times
+ + *subroutine* **initialize**: tested **2** times
  + *function* **primitive_compressible_pointer**: tested **1** times
  + *function* **left_eigenvectors**: tested **1** times
  + *function* **right_eigenvectors**: tested **1** times
  + *function* **array**: tested **1** times
- + *subroutine* **initialize**: tested **1** times
  + *function* **prim_divide_real**: tested **1** times
  + *function* **prim_multiply_real**: tested **1** times
  + *function* **real_multiply_prim**: tested **1** times
