@@ -1,15 +1,15 @@
 ### Coverage analysis of *foreseer_compressible_transformations.f90*
 
-|Metrics|||
+|Metrics| | |
 | --- | --- | --- |
-|Number of executable lines          |10||
+|Number of executable lines          |10| |
 |Number of executed lines            |10|100%|
 |Number of unexecuted lines          |0|0%|
-|Average hits per executed line      |61||
-|Number of procedures                |2||
+|Average hits per executed line      |61| |
+|Number of procedures                |2| |
 |Number of executed procedures       |2|100%|
 |Number of unexecuted procedures     |0|0%|
-|Average hits per executed procedure |51||
+|Average hits per executed procedure |51| |
 
  --- 
 [![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:9A&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=100%25%7c0%25)]()

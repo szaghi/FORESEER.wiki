@@ -1,15 +1,15 @@
 ### Coverage analysis of *foreseer_riemann_solver_compressible_object.f90*
 
-|Metrics|||
+|Metrics| | |
 | --- | --- | --- |
-|Number of executable lines          |54||
+|Number of executable lines          |54| |
 |Number of executed lines            |47|87%|
 |Number of unexecuted lines          |7|13%|
-|Average hits per executed line      |2325||
-|Number of procedures                |3||
+|Average hits per executed line      |2325| |
+|Number of procedures                |3| |
 |Number of executed procedures       |3|100%|
 |Number of unexecuted procedures     |0|0%|
-|Average hits per executed procedure |2024||
+|Average hits per executed procedure |2024| |
 
  --- 
 [![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:1I&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=87%25%7c13%25)]()
