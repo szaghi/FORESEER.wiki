@@ -5,11 +5,11 @@
 |Number of executable lines          |66||
 |Number of executed lines            |61|92%|
 |Number of unexecuted lines          |5|8%|
-|Average hits per executed line      |2088||
+|Average hits per executed line      |2089||
 |Number of procedures                |9||
 |Number of executed procedures       |9|100%|
 |Number of unexecuted procedures     |0|0%|
-|Average hits per executed procedure |2022||
+|Average hits per executed procedure |2023||
 
  --- 
 [![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:4F&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=92%25%7c8%25)]()
@@ -21,13 +21,13 @@
 
 #### Executed procedures
 
- + *subroutine* **compute_waves**: tested **6063** times
- + *subroutine* **compute_up23**: tested **6063** times
- + *subroutine* **compute_waves_up23**: tested **6063** times
- + *subroutine* **initialize**: tested **4** times
+ + *subroutine* **compute_waves**: tested **6066** times
+ + *subroutine* **compute_up23**: tested **6065** times
+ + *subroutine* **compute_waves_up23**: tested **6065** times
+ + *subroutine* **initialize**: tested **6** times
+ + *subroutine* **compute_u23**: tested **3** times
+ + *subroutine* **compute_waves_u23**: tested **3** times
  + *subroutine* **solve**: tested **2** times
- + *subroutine* **compute_u23**: tested **2** times
- + *subroutine* **compute_waves_u23**: tested **2** times
  + *subroutine* **solve_u23**: tested **1** times
  + *subroutine* **solve_up23**: tested **1** times
 

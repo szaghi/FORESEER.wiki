@@ -5,11 +5,11 @@
 |Number of executable lines          |111||
 |Number of executed lines            |108|97%|
 |Number of unexecuted lines          |3|3%|
-|Average hits per executed line      |15560||
+|Average hits per executed line      |15563||
 |Number of procedures                |19||
 |Number of executed procedures       |19|100%|
 |Number of unexecuted procedures     |0|0%|
-|Average hits per executed procedure |15275||
+|Average hits per executed procedure |15278||
 
  --- 
 [![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:7C&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=97%25%7c3%25)]()
@@ -21,18 +21,18 @@
 
 #### Executed procedures
 
- + *subroutine* **cons_assign_cons**: tested **108735** times
- + *function* **velocity**: tested **60515** times
- + *function* **pressure**: tested **30257** times
- + *subroutine* **compute_fluxes**: tested **24250** times
- + *function* **real_multiply_cons**: tested **18125** times
- + *function* **sub**: tested **18125** times
- + *function* **conservative_compressible_pointer**: tested **12125** times
- + *function* **add**: tested **12063** times
+ + *subroutine* **cons_assign_cons**: tested **108743** times
+ + *function* **velocity**: tested **60531** times
+ + *function* **pressure**: tested **30265** times
+ + *subroutine* **compute_fluxes**: tested **24254** times
+ + *function* **real_multiply_cons**: tested **18127** times
+ + *function* **sub**: tested **18127** times
+ + *function* **conservative_compressible_pointer**: tested **12129** times
+ + *function* **add**: tested **12065** times
  + *function* **cons_divide_real**: tested **6001** times
- + *function* **description**: tested **16** times
- + *function* **conservative_compressible_instance**: tested **10** times
- + *subroutine* **compute_fluxes_from_primitive**: tested **6** times
+ + *function* **description**: tested **24** times
+ + *function* **conservative_compressible_instance**: tested **12** times
+ + *subroutine* **compute_fluxes_from_primitive**: tested **8** times
  + *subroutine* **destroy**: tested **4** times
  + *function* **array**: tested **1** times
  + *subroutine* **initialize**: tested **1** times
