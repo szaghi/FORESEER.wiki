@@ -5,11 +5,11 @@
 |Number of executable lines          |99| |
 |Number of executed lines            |99|100%|
 |Number of unexecuted lines          |0|0%|
-|Average hits per executed line      |2989| |
+|Average hits per executed line      |15521| |
 |Number of procedures                |17| |
 |Number of executed procedures       |17|100%|
 |Number of unexecuted procedures     |0|0%|
-|Average hits per executed procedure |3833| |
+|Average hits per executed procedure |21282| |
 
  --- 
 [![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:9A&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=100%25%7c0%25)]()
@@ -21,17 +21,17 @@
 
 #### Executed procedures
 
- + *function* **g**: tested **34166** times
- + *function* **speed_of_sound**: tested **18144** times
- + *subroutine* **eos_assign_eos**: tested **12517** times
- + *function* **gp1**: tested **96** times
- + *function* **density**: tested **52** times
- + *function* **gm1**: tested **51** times
- + *function* **delta**: tested **46** times
- + *function* **eta**: tested **34** times
- + *function* **energy**: tested **23** times
- + *subroutine* **compute_derivate**: tested **15** times
- + *function* **eos_compressible_instance**: tested **15** times
+ + *function* **g**: tested **114620** times
+ + *function* **speed_of_sound**: tested **72498** times
+ + *subroutine* **eos_assign_eos**: tested **49954** times
+ + *function* **delta**: tested **38075** times
+ + *function* **gp1**: tested **23280** times
+ + *function* **density**: tested **19649** times
+ + *function* **gm1**: tested **17702** times
+ + *function* **eta**: tested **13827** times
+ + *function* **energy**: tested **12142** times
+ + *subroutine* **compute_derivate**: tested **18** times
+ + *function* **eos_compressible_instance**: tested **18** times
  + *function* **cv**: tested **4** times
  + *function* **cp**: tested **2** times
  + *function* **description**: tested **2** times

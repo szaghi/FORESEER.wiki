@@ -5,11 +5,11 @@
 |Number of executable lines          |112| |
 |Number of executed lines            |110|98%|
 |Number of unexecuted lines          |2|2%|
-|Average hits per executed line      |9| |
+|Average hits per executed line      |28| |
 |Number of procedures                |19| |
 |Number of executed procedures       |19|100%|
 |Number of unexecuted procedures     |0|0%|
-|Average hits per executed procedure |13| |
+|Average hits per executed procedure |44| |
 
  --- 
 [![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:8B&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=98%25%7c2%25)]()
@@ -21,8 +21,8 @@
 
 #### Executed procedures
 
- + *function* **momentum**: tested **103** times
- + *function* **energy**: tested **102** times
+ + *function* **momentum**: tested **403** times
+ + *function* **energy**: tested **402** times
  + *subroutine* **prim_assign_prim**: tested **21** times
  + *function* **primitive_compressible_instance**: tested **5** times
  + *function* **description**: tested **2** times

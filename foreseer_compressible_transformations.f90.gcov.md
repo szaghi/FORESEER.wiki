@@ -5,11 +5,11 @@
 |Number of executable lines          |10| |
 |Number of executed lines            |10|100%|
 |Number of unexecuted lines          |0|0%|
-|Average hits per executed line      |61| |
+|Average hits per executed line      |241| |
 |Number of procedures                |2| |
 |Number of executed procedures       |2|100%|
 |Number of unexecuted procedures     |0|0%|
-|Average hits per executed procedure |51| |
+|Average hits per executed procedure |201| |
 
  --- 
 [![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:9A&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=65C1FF|FF9260&chl=100%25%7c0%25)]()
@@ -21,7 +21,7 @@
 
 #### Executed procedures
 
- + *function* **primitive_to_conservative_compressible**: tested **101** times
+ + *function* **primitive_to_conservative_compressible**: tested **401** times
  + *function* **conservative_to_primitive_compressible**: tested **1** times
 
  --- 
